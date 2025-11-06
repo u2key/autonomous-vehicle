@@ -36,7 +36,7 @@ module AutonomousVehicle
   IBUFG ibuf_clk(.I(sysclk), .O(sysclk_ibuf));
   BUFG buf_clk(.I(sysclk_ibuf), .O(clk));
 
-  wire ps_clko; 
+  wire ps_clk; 
   wire [31:0] ps_gpio_i0, ps_gpio_o0, ps_gpio_i1, ps_gpio_o1;
   wire ps_nrst;
   Zynq_PS Zynq_PS_0 (
@@ -50,7 +50,7 @@ module AutonomousVehicle
 
   reg [31:0] ps_counter;
   reg [3:0] sw_r, btn_r;
-  always @(posedge ps_clko) begin
+  always @(posedge ps_clk) begin
     if (!ps_nrst) begin
       ps_counter <= 0;
     end else begin
