@@ -4,6 +4,12 @@ module AutonomousVehicle
     input  [3:0] sw,
     input  [3:0] btn,
     output [3:0] led,
+    output led4_r,
+    output led4_g,
+    output led4_b,
+    output led5_r,
+    output led5_g,
+    output led5_b,
     inout  [7:0] ja,
     inout  [7:0] jb,
     inout  [7:0] jc,
@@ -62,8 +68,14 @@ module AutonomousVehicle
     end
   end
 
-  assign ps_gpio_i0 = {12'b0, sw_r, 12'b0, btn_r};
+  assign ps_gpio_i0 = {28'b0, btn_r};
   assign ps_gpio_i1 = ps_counter;
 
-  assign led = ps_gpio_o0;
+  assign led[3:0] = ps_gpio_o0[3:0];
+  assign led4_r = ~sw[0] & sw[1];
+  assign led4_g = ~sw[0] & sw[2];
+  assign led4_b = ~sw[0] & sw[3];
+  assign led5_r = sw[0] & sw[1];
+  assign led5_g = sw[0] & sw[2];
+  assign led5_b = sw[0] & sw[3];
 endmodule
