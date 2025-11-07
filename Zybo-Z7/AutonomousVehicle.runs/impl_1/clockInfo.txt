@@ -1,7 +1,7 @@
 -------------------------------------
 | Tool Version : Vivado v.2025.1
-| Date         : Fri Oct 31 17:37:36 2025
-| Host         : Lavie03
+| Date         : Fri Nov  7 14:46:44 2025
+| Host         : ourslab
 | Design       : design_1
 | Device       : xc7z020-clg400-1--
 -------------------------------------
