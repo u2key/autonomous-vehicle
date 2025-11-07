@@ -157,6 +157,7 @@ wget https://raw.githubusercontent.com/Digilent/digilent-xdc/refs/heads/master/Z
   - `Conponent Location`: `C:\Users\admin\Documents\autonomous-vehicle\Zybo-Z7\Vitis\`
   - Enable `Select Platform Creation Flow` > `Hardware Design`
   - Add `C:\Users\admin\Documents\autonomous-vehicle\Zybo-Z7\system.xsa` to `Hardware Design (XSA) For Implementation`
+  - Set `linux` to `Operating system`
   - `Finish`
 - `Flow` > `Component` > `platform` > `Build`
 
@@ -166,6 +167,7 @@ wget https://raw.githubusercontent.com/Digilent/digilent-xdc/refs/heads/master/Z
     - `Component name`: `application`
     - `Component location`: `C:\Users\admin\Documents\autonomous-vehicle\Zybo-Z7\Vitis\`
   - `Select Platform`: `platform`
+  - `Sysroot`: `C:\Users\admin\Documents\petalinux\build\sysroots\x86_64-petalinux-linux\`
   - `Finish`
 - `application` > `Sources` > `src`
   - Create `main.c`
