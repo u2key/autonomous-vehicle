@@ -161,19 +161,27 @@ wget https://raw.githubusercontent.com/Digilent/digilent-xdc/refs/heads/master/Z
   - `Finish`
 - `Flow` > `Component` > `platform` > `Build`
 
-### 3.10. Create Application
+### 3.10. Generate sysroot
+```
+cd /opt/petalinux/SampleProject/
+```
+```
+petalinux-build --sdk
+```
+
+### 3.11. Create Application
 - `File` > `New Component` > `Application`
   - `Name and Location`
     - `Component name`: `application`
     - `Component location`: `C:\Users\admin\Documents\autonomous-vehicle\Zybo-Z7\Vitis\`
   - `Select Platform`: `platform`
-  - `Sysroot`: `C:\Users\admin\Documents\petalinux\build\sysroots\x86_64-petalinux-linux\`
+  - `Sysroot`: `C:\Users\admin\Documents\sysroots\sysroots\x86_64-petalinux-linux\`
   - `Finish`
 - `application` > `Sources` > `src`
   - Create `main.c`
 - `Flow` > `Component` > `application` > `Build`
 
-### 3.11. Create Boot Image
+### 3.12. Create Boot Image
 - Select `Flow` > `Component` > `application`
 - `Vitis` > `Create Boot Image` > `Zynq`
   - Enable `Create a new BIF file`
