@@ -189,5 +189,8 @@ wget https://raw.githubusercontent.com/Digilent/digilent-xdc/refs/heads/master/Z
 sudo apt install gpiod libgpiod-dev
 ```
 ```
+gpioinfo
+```
+```
 gcc main.c -o main -lgpiod
 ```
