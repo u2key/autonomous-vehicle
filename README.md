@@ -161,15 +161,7 @@ wget https://raw.githubusercontent.com/Digilent/digilent-xdc/refs/heads/master/Z
   - `Finish`
 - `Flow` > `Component` > `platform` > `Build`
 
-### 3.10. Generate sysroot
-```
-cd /opt/petalinux/SampleProject/
-```
-```
-petalinux-build --sdk
-```
-
-### 3.11. Create Application
+### 3.10. Create Application
 - `File` > `New Component` > `Application`
   - `Name and Location`
     - `Component name`: `application`
@@ -181,7 +173,7 @@ petalinux-build --sdk
   - Create `main.c`
 - `Flow` > `Component` > `application` > `Build`
 
-### 3.12. Create Boot Image
+### 3.11. Create Boot Image
 - Select `Flow` > `Component` > `application`
 - `Vitis` > `Create Boot Image` > `Zynq`
   - Enable `Create a new BIF file`
