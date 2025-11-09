@@ -124,8 +124,8 @@ wget https://raw.githubusercontent.com/Digilent/digilent-xdc/refs/heads/master/Z
     - Set `Port name` to `ps_gpio_i1`
   - `axi_gpio_0` > `GPIO2 +` >  `gpio2_io_o[31:0]` > `Create Port`
     - Set `Port name` to `ps_gpio_o1`
-  - `BLOCK DESIGN` > `Platform Setup` > `AXI Port` 
-    - Set `Enabled` of `M48`, `M49`, `M50` and `M51`
+  - `BLOCK DESIGN` > `Platform Setup` > `AXI Port`
+    - Set `Enabled` of `M_AXI_GP1`, `S_AXI_ACP`, `S_AXI_HP0`, `S_AXI_HP1`, `S_AXI_HP2` and `S_AXI_HP3` 
   - `BLOCK DESIGN` > `Platform Setup` > `Clock`
     - Set `Is Default` of `FCLK_CLK0`
   - `Diagram` > `Validate Design`
@@ -148,7 +148,7 @@ wget https://raw.githubusercontent.com/Digilent/digilent-xdc/refs/heads/master/Z
   - Select `Include bitstream`
   - XSA file name: `system`
 
-### 3.8. Open Vitis IDE
+### 3.8. (For baremetal use) Open Vitis IDE 
 - Set `File` > `Set Workspace` to `C:\Users\admin\Documents\autonomous-vehicle\Zybo-Z7\Vitis\`
 
 ### 3.9. Create Platform
@@ -186,7 +186,7 @@ wget https://raw.githubusercontent.com/Digilent/digilent-xdc/refs/heads/master/Z
 
 ## 4. On Petalinux
 ```
-sudo apt install gpiod libgpiod-dev
+sudo apt install device-tree-compiler gpiod libgpiod-dev 
 ```
 ```
 gpioinfo
