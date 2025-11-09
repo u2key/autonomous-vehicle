@@ -57,6 +57,7 @@ if {$::dispatch::connected} {
 
 OPTRACE "Zynq_PS_processing_system7_0_0_synth_1" START { ROLLUP_AUTO }
 set_param general.usePosixSpawnForFork 1
+set_param bd.open.in_stealth_mode 1
 set_param project.vivado.isBlockSynthRun true
 set_msg_config -msgmgr_mode ooc_run
 OPTRACE "Creating in-memory project" START { }
@@ -77,7 +78,7 @@ set_property ip_output_repo c:/Users/admin/Documents/autonomous-vehicle/Zybo-Z7/
 set_property ip_cache_permissions {read write} [current_project]
 OPTRACE "Creating in-memory project" END { }
 OPTRACE "Adding files" START { }
-read_ip -quiet c:/Users/admin/Documents/autonomous-vehicle/Zybo-Z7/AutonomousVehicle.srcs/sources_1/bd/Zynq_PS/ip/Zynq_PS_processing_system7_0_0/Zynq_PS_processing_system7_0_0.xci
+read_ip -quiet C:/Users/admin/Documents/autonomous-vehicle/Zybo-Z7/AutonomousVehicle.srcs/sources_1/bd/Zynq_PS/ip/Zynq_PS_processing_system7_0_0/Zynq_PS_processing_system7_0_0.xci
 set_property used_in_implementation false [get_files -all c:/Users/admin/Documents/autonomous-vehicle/Zybo-Z7/AutonomousVehicle.gen/sources_1/bd/Zynq_PS/ip/Zynq_PS_processing_system7_0_0/Zynq_PS_processing_system7_0_0.xdc]
 
 OPTRACE "Adding files" END { }

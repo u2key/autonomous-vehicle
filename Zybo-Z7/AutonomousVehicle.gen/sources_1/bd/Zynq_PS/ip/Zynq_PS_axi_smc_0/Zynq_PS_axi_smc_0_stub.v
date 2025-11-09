@@ -2,10 +2,10 @@
 // Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 // --------------------------------------------------------------------------------
 // Tool Version: Vivado v.2025.1 (win64) Build 6140274 Thu May 22 00:12:29 MDT 2025
-// Date        : Fri Oct 31 16:46:02 2025
-// Host        : Lavie03 running 64-bit major release  (build 9200)
-// Command     : write_verilog -force -mode synth_stub -rename_top Zynq_PS_axi_smc_0 -prefix
-//               Zynq_PS_axi_smc_0_ Zynq_PS_axi_smc_0_stub.v
+// Date        : Sun Nov  9 16:18:26 2025
+// Host        : ourslab running 64-bit major release  (build 9200)
+// Command     : write_verilog -force -mode synth_stub
+//               c:/Users/admin/Documents/autonomous-vehicle/Zybo-Z7/AutonomousVehicle.gen/sources_1/bd/Zynq_PS/ip/Zynq_PS_axi_smc_0/Zynq_PS_axi_smc_0_stub.v
 // Design      : Zynq_PS_axi_smc_0
 // Purpose     : Stub declaration of top-level module interface
 // Device      : xc7z020clg400-1

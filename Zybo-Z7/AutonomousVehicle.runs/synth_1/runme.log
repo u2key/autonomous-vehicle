@@ -8,12 +8,12 @@
   **** SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
   **** IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
   **** SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
-  **** Start of session at: Fri Nov  7 14:44:51 2025
+  **** Start of session at: Sun Nov  9 16:18:29 2025
     ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
     ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 
 source AutonomousVehicle.tcl -notrace
-create_project: Time (s): cpu = 00:00:09 ; elapsed = 00:00:06 . Memory (MB): peak = 603.484 ; gain = 210.273
+create_project: Time (s): cpu = 00:00:10 ; elapsed = 00:00:07 . Memory (MB): peak = 604.820 ; gain = 211.977
 INFO: [IP_Flow 19-234] Refreshing IP repositories
 INFO: [IP_Flow 19-1704] No user IP repositories specified
 INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/ProgramFiles/Xilinx/2025.1/Vivado/data/ip'.
@@ -29,9 +29,9 @@ INFO: [Designutils 20-5440] No compile time benefit to using incremental synthes
 INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
 INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
 INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
-INFO: [Synth 8-7075] Helper process launched with PID 6156
+INFO: [Synth 8-7075] Helper process launched with PID 17068
 ---------------------------------------------------------------------------------
-Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 1366.539 ; gain = 493.777
+Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 1369.547 ; gain = 494.863
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-6157] synthesizing module 'AutonomousVehicle' [C:/Users/admin/Documents/autonomous-vehicle/Zybo-Z7/AutonomousVehicle.v:1]
 INFO: [Synth 8-6157] synthesizing module 'IBUFG' [C:/ProgramFiles/Xilinx/2025.1/Vivado/scripts/rt/data/unisim_comp.v:77352]
@@ -39,23 +39,23 @@ INFO: [Synth 8-6155] done synthesizing module 'IBUFG' (0#1) [C:/ProgramFiles/Xil
 INFO: [Synth 8-6157] synthesizing module 'BUFG' [C:/ProgramFiles/Xilinx/2025.1/Vivado/scripts/rt/data/unisim_comp.v:2678]
 INFO: [Synth 8-6155] done synthesizing module 'BUFG' (0#1) [C:/ProgramFiles/Xilinx/2025.1/Vivado/scripts/rt/data/unisim_comp.v:2678]
 INFO: [Synth 8-6157] synthesizing module 'Zynq_PS' [c:/Users/admin/Documents/autonomous-vehicle/Zybo-Z7/AutonomousVehicle.gen/sources_1/bd/Zynq_PS/synth/Zynq_PS.v:13]
-INFO: [Synth 8-6157] synthesizing module 'Zynq_PS_axi_gpio_0_0' [C:/Users/admin/Documents/autonomous-vehicle/Zybo-Z7/AutonomousVehicle.runs/synth_1/.Xil/Vivado-1232-ourslab/realtime/Zynq_PS_axi_gpio_0_0_stub.v:6]
-INFO: [Synth 8-6155] done synthesizing module 'Zynq_PS_axi_gpio_0_0' (0#1) [C:/Users/admin/Documents/autonomous-vehicle/Zybo-Z7/AutonomousVehicle.runs/synth_1/.Xil/Vivado-1232-ourslab/realtime/Zynq_PS_axi_gpio_0_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'Zynq_PS_axi_gpio_0_0' [C:/Users/admin/Documents/autonomous-vehicle/Zybo-Z7/AutonomousVehicle.runs/synth_1/.Xil/Vivado-6072-ourslab/realtime/Zynq_PS_axi_gpio_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'Zynq_PS_axi_gpio_0_0' (0#1) [C:/Users/admin/Documents/autonomous-vehicle/Zybo-Z7/AutonomousVehicle.runs/synth_1/.Xil/Vivado-6072-ourslab/realtime/Zynq_PS_axi_gpio_0_0_stub.v:6]
 WARNING: [Synth 8-7071] port 'gpio_io_t' of module 'Zynq_PS_axi_gpio_0_0' is unconnected for instance 'axi_gpio_0' [c:/Users/admin/Documents/autonomous-vehicle/Zybo-Z7/AutonomousVehicle.gen/sources_1/bd/Zynq_PS/synth/Zynq_PS.v:154]
 WARNING: [Synth 8-7071] port 'gpio2_io_t' of module 'Zynq_PS_axi_gpio_0_0' is unconnected for instance 'axi_gpio_0' [c:/Users/admin/Documents/autonomous-vehicle/Zybo-Z7/AutonomousVehicle.gen/sources_1/bd/Zynq_PS/synth/Zynq_PS.v:154]
 WARNING: [Synth 8-7023] instance 'axi_gpio_0' of module 'Zynq_PS_axi_gpio_0_0' has 25 connections declared, but only 23 given [c:/Users/admin/Documents/autonomous-vehicle/Zybo-Z7/AutonomousVehicle.gen/sources_1/bd/Zynq_PS/synth/Zynq_PS.v:154]
-INFO: [Synth 8-6157] synthesizing module 'Zynq_PS_axi_smc_0' [C:/Users/admin/Documents/autonomous-vehicle/Zybo-Z7/AutonomousVehicle.runs/synth_1/.Xil/Vivado-1232-ourslab/realtime/Zynq_PS_axi_smc_0_stub.v:6]
-INFO: [Synth 8-6155] done synthesizing module 'Zynq_PS_axi_smc_0' (0#1) [C:/Users/admin/Documents/autonomous-vehicle/Zybo-Z7/AutonomousVehicle.runs/synth_1/.Xil/Vivado-1232-ourslab/realtime/Zynq_PS_axi_smc_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'Zynq_PS_axi_smc_0' [C:/Users/admin/Documents/autonomous-vehicle/Zybo-Z7/AutonomousVehicle.runs/synth_1/.Xil/Vivado-6072-ourslab/realtime/Zynq_PS_axi_smc_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'Zynq_PS_axi_smc_0' (0#1) [C:/Users/admin/Documents/autonomous-vehicle/Zybo-Z7/AutonomousVehicle.runs/synth_1/.Xil/Vivado-6072-ourslab/realtime/Zynq_PS_axi_smc_0_stub.v:6]
 WARNING: [Synth 8-7071] port 'M00_AXI_awprot' of module 'Zynq_PS_axi_smc_0' is unconnected for instance 'axi_smc' [c:/Users/admin/Documents/autonomous-vehicle/Zybo-Z7/AutonomousVehicle.gen/sources_1/bd/Zynq_PS/synth/Zynq_PS.v:178]
 WARNING: [Synth 8-7071] port 'M00_AXI_arprot' of module 'Zynq_PS_axi_smc_0' is unconnected for instance 'axi_smc' [c:/Users/admin/Documents/autonomous-vehicle/Zybo-Z7/AutonomousVehicle.gen/sources_1/bd/Zynq_PS/synth/Zynq_PS.v:178]
 WARNING: [Synth 8-7023] instance 'axi_smc' of module 'Zynq_PS_axi_smc_0' has 59 connections declared, but only 57 given [c:/Users/admin/Documents/autonomous-vehicle/Zybo-Z7/AutonomousVehicle.gen/sources_1/bd/Zynq_PS/synth/Zynq_PS.v:178]
-INFO: [Synth 8-6157] synthesizing module 'Zynq_PS_processing_system7_0_0' [C:/Users/admin/Documents/autonomous-vehicle/Zybo-Z7/AutonomousVehicle.runs/synth_1/.Xil/Vivado-1232-ourslab/realtime/Zynq_PS_processing_system7_0_0_stub.v:6]
-INFO: [Synth 8-6155] done synthesizing module 'Zynq_PS_processing_system7_0_0' (0#1) [C:/Users/admin/Documents/autonomous-vehicle/Zybo-Z7/AutonomousVehicle.runs/synth_1/.Xil/Vivado-1232-ourslab/realtime/Zynq_PS_processing_system7_0_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'Zynq_PS_processing_system7_0_0' [C:/Users/admin/Documents/autonomous-vehicle/Zybo-Z7/AutonomousVehicle.runs/synth_1/.Xil/Vivado-6072-ourslab/realtime/Zynq_PS_processing_system7_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'Zynq_PS_processing_system7_0_0' (0#1) [C:/Users/admin/Documents/autonomous-vehicle/Zybo-Z7/AutonomousVehicle.runs/synth_1/.Xil/Vivado-6072-ourslab/realtime/Zynq_PS_processing_system7_0_0_stub.v:6]
 WARNING: [Synth 8-7071] port 'USB0_PORT_INDCTL' of module 'Zynq_PS_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Users/admin/Documents/autonomous-vehicle/Zybo-Z7/AutonomousVehicle.gen/sources_1/bd/Zynq_PS/synth/Zynq_PS.v:236]
 WARNING: [Synth 8-7071] port 'USB0_VBUS_PWRSELECT' of module 'Zynq_PS_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/Users/admin/Documents/autonomous-vehicle/Zybo-Z7/AutonomousVehicle.gen/sources_1/bd/Zynq_PS/synth/Zynq_PS.v:236]
 WARNING: [Synth 8-7023] instance 'processing_system7_0' of module 'Zynq_PS_processing_system7_0_0' has 65 connections declared, but only 63 given [c:/Users/admin/Documents/autonomous-vehicle/Zybo-Z7/AutonomousVehicle.gen/sources_1/bd/Zynq_PS/synth/Zynq_PS.v:236]
-INFO: [Synth 8-6157] synthesizing module 'Zynq_PS_rst_ps7_0_100M_0' [C:/Users/admin/Documents/autonomous-vehicle/Zybo-Z7/AutonomousVehicle.runs/synth_1/.Xil/Vivado-1232-ourslab/realtime/Zynq_PS_rst_ps7_0_100M_0_stub.v:6]
-INFO: [Synth 8-6155] done synthesizing module 'Zynq_PS_rst_ps7_0_100M_0' (0#1) [C:/Users/admin/Documents/autonomous-vehicle/Zybo-Z7/AutonomousVehicle.runs/synth_1/.Xil/Vivado-1232-ourslab/realtime/Zynq_PS_rst_ps7_0_100M_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'Zynq_PS_rst_ps7_0_100M_0' [C:/Users/admin/Documents/autonomous-vehicle/Zybo-Z7/AutonomousVehicle.runs/synth_1/.Xil/Vivado-6072-ourslab/realtime/Zynq_PS_rst_ps7_0_100M_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'Zynq_PS_rst_ps7_0_100M_0' (0#1) [C:/Users/admin/Documents/autonomous-vehicle/Zybo-Z7/AutonomousVehicle.runs/synth_1/.Xil/Vivado-6072-ourslab/realtime/Zynq_PS_rst_ps7_0_100M_0_stub.v:6]
 WARNING: [Synth 8-7071] port 'mb_reset' of module 'Zynq_PS_rst_ps7_0_100M_0' is unconnected for instance 'rst_ps7_0_100M' [c:/Users/admin/Documents/autonomous-vehicle/Zybo-Z7/AutonomousVehicle.gen/sources_1/bd/Zynq_PS/synth/Zynq_PS.v:300]
 WARNING: [Synth 8-7071] port 'bus_struct_reset' of module 'Zynq_PS_rst_ps7_0_100M_0' is unconnected for instance 'rst_ps7_0_100M' [c:/Users/admin/Documents/autonomous-vehicle/Zybo-Z7/AutonomousVehicle.gen/sources_1/bd/Zynq_PS/synth/Zynq_PS.v:300]
 WARNING: [Synth 8-7071] port 'peripheral_reset' of module 'Zynq_PS_rst_ps7_0_100M_0' is unconnected for instance 'rst_ps7_0_100M' [c:/Users/admin/Documents/autonomous-vehicle/Zybo-Z7/AutonomousVehicle.gen/sources_1/bd/Zynq_PS/synth/Zynq_PS.v:300]
@@ -111,18 +111,18 @@ WARNING: [Synth 8-7129] Port je[0] in module AutonomousVehicle is either unconne
 WARNING: [Synth 8-7129] Port DDR_cke in module AutonomousVehicle is either unconnected or has no load
 WARNING: [Synth 8-7129] Port DDR_cs_n in module AutonomousVehicle is either unconnected or has no load
 ---------------------------------------------------------------------------------
-Finished RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 1480.762 ; gain = 608.000
+Finished RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1482.672 ; gain = 607.988
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 1480.762 ; gain = 608.000
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1482.672 ; gain = 607.988
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 1480.762 ; gain = 608.000
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1482.672 ; gain = 607.988
 ---------------------------------------------------------------------------------
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 1480.762 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 1482.672 ; gain = 0.000
 INFO: [Netlist 29-17] Analyzing 1 Unisim elements for replacement
 WARNING: [Netlist 29-432] The IBUFG primitive 'ibuf_clk' has been retargeted to an IBUF primitive only. No BUFG will be added. If a global buffer is intended, please instantiate an available global clock primitive from the current architecture.
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
@@ -164,32 +164,32 @@ Parsing XDC File [C:/Users/admin/Documents/autonomous-vehicle/Zybo-Z7/Autonomous
 Finished Parsing XDC File [C:/Users/admin/Documents/autonomous-vehicle/Zybo-Z7/AutonomousVehicle.runs/synth_1/dont_touch.xdc]
 Completed Processing XDC Constraints
 
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1550.680 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1501.137 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
   A total of 1 instances were transformed.
   IBUFG => IBUF: 1 instance 
 
-Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 1550.680 ; gain = 0.000
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 1501.137 ; gain = 0.000
 INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
 INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
 ---------------------------------------------------------------------------------
-Finished Constraint Validation : Time (s): cpu = 00:00:11 ; elapsed = 00:00:13 . Memory (MB): peak = 1550.680 ; gain = 677.918
+Finished Constraint Validation : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 1501.137 ; gain = 626.453
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Loading Part and Timing Information
 ---------------------------------------------------------------------------------
 Loading part: xc7z020clg400-1
 ---------------------------------------------------------------------------------
-Finished Loading Part and Timing Information : Time (s): cpu = 00:00:11 ; elapsed = 00:00:13 . Memory (MB): peak = 1550.680 ; gain = 677.918
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 1501.137 ; gain = 626.453
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying 'set_property' XDC Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 1550.680 ; gain = 677.918
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 1501.137 ; gain = 626.453
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 1550.680 ; gain = 677.918
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 1501.137 ; gain = 626.453
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start RTL Component Statistics 
@@ -256,25 +256,25 @@ WARNING: [Synth 8-7129] Port je[0] in module AutonomousVehicle is either unconne
 WARNING: [Synth 8-7129] Port DDR_cke in module AutonomousVehicle is either unconnected or has no load
 WARNING: [Synth 8-7129] Port DDR_cs_n in module AutonomousVehicle is either unconnected or has no load
 ---------------------------------------------------------------------------------
-Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:13 ; elapsed = 00:00:15 . Memory (MB): peak = 1550.680 ; gain = 677.918
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 1530.734 ; gain = 656.051
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying XDC Timing Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:18 ; elapsed = 00:00:20 . Memory (MB): peak = 1683.094 ; gain = 810.332
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:16 ; elapsed = 00:00:18 . Memory (MB): peak = 1685.996 ; gain = 811.312
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Timing Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Timing Optimization : Time (s): cpu = 00:00:18 ; elapsed = 00:00:20 . Memory (MB): peak = 1702.434 ; gain = 829.672
+Finished Timing Optimization : Time (s): cpu = 00:00:16 ; elapsed = 00:00:18 . Memory (MB): peak = 1705.672 ; gain = 830.988
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Technology Mapping
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Technology Mapping : Time (s): cpu = 00:00:18 ; elapsed = 00:00:20 . Memory (MB): peak = 1702.434 ; gain = 829.672
+Finished Technology Mapping : Time (s): cpu = 00:00:16 ; elapsed = 00:00:18 . Memory (MB): peak = 1705.672 ; gain = 830.988
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start IO Insertion
@@ -292,37 +292,37 @@ Start Final Netlist Cleanup
 Finished Final Netlist Cleanup
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished IO Insertion : Time (s): cpu = 00:00:21 ; elapsed = 00:00:24 . Memory (MB): peak = 1928.387 ; gain = 1055.625
+Finished IO Insertion : Time (s): cpu = 00:00:19 ; elapsed = 00:00:21 . Memory (MB): peak = 1931.184 ; gain = 1056.500
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Instances
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Instances : Time (s): cpu = 00:00:21 ; elapsed = 00:00:24 . Memory (MB): peak = 1928.387 ; gain = 1055.625
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:19 ; elapsed = 00:00:21 . Memory (MB): peak = 1931.184 ; gain = 1056.500
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Rebuilding User Hierarchy
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:21 ; elapsed = 00:00:24 . Memory (MB): peak = 1928.387 ; gain = 1055.625
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:19 ; elapsed = 00:00:21 . Memory (MB): peak = 1931.184 ; gain = 1056.500
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Ports
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Ports : Time (s): cpu = 00:00:21 ; elapsed = 00:00:24 . Memory (MB): peak = 1928.387 ; gain = 1055.625
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:19 ; elapsed = 00:00:21 . Memory (MB): peak = 1931.184 ; gain = 1056.500
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:21 ; elapsed = 00:00:24 . Memory (MB): peak = 1928.387 ; gain = 1055.625
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:19 ; elapsed = 00:00:21 . Memory (MB): peak = 1931.184 ; gain = 1056.500
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Nets
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Nets : Time (s): cpu = 00:00:21 ; elapsed = 00:00:24 . Memory (MB): peak = 1928.387 ; gain = 1055.625
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:19 ; elapsed = 00:00:21 . Memory (MB): peak = 1931.184 ; gain = 1056.500
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Writing Synthesis Report
@@ -357,19 +357,19 @@ Report Cell Usage:
 |13    |OBUF                         |    10|
 +------+-----------------------------+------+
 ---------------------------------------------------------------------------------
-Finished Writing Synthesis Report : Time (s): cpu = 00:00:21 ; elapsed = 00:00:24 . Memory (MB): peak = 1928.387 ; gain = 1055.625
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:19 ; elapsed = 00:00:21 . Memory (MB): peak = 1931.184 ; gain = 1056.500
 ---------------------------------------------------------------------------------
 Synthesis finished with 0 errors, 0 critical warnings and 43 warnings.
-Synthesis Optimization Runtime : Time (s): cpu = 00:00:14 ; elapsed = 00:00:22 . Memory (MB): peak = 1928.387 ; gain = 985.707
-Synthesis Optimization Complete : Time (s): cpu = 00:00:21 ; elapsed = 00:00:24 . Memory (MB): peak = 1928.387 ; gain = 1055.625
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:13 ; elapsed = 00:00:19 . Memory (MB): peak = 1931.184 ; gain = 1038.035
+Synthesis Optimization Complete : Time (s): cpu = 00:00:19 ; elapsed = 00:00:21 . Memory (MB): peak = 1931.184 ; gain = 1056.500
 INFO: [Project 1-571] Translating synthesized netlist
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 1928.387 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 1931.184 ; gain = 0.000
 INFO: [Netlist 29-17] Analyzing 9 Unisim elements for replacement
 WARNING: [Netlist 29-432] The IBUFG primitive 'ibuf_clk' has been retargeted to an IBUF primitive only. No BUFG will be added. If a global buffer is intended, please instantiate an available global clock primitive from the current architecture.
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-570] Preparing netlist for logic optimization
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1937.164 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1939.773 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
   A total of 1 instances were transformed.
   IBUFG => IBUF: 1 instance 
@@ -378,8 +378,8 @@ Synth Design complete | Checksum: b8771674
 INFO: [Common 17-83] Releasing license: Synthesis
 42 Infos, 124 Warnings, 0 Critical Warnings and 0 Errors encountered.
 synth_design completed successfully
-synth_design: Time (s): cpu = 00:00:25 ; elapsed = 00:00:30 . Memory (MB): peak = 1937.164 ; gain = 1297.312
-Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1937.164 ; gain = 0.000
+synth_design: Time (s): cpu = 00:00:22 ; elapsed = 00:00:26 . Memory (MB): peak = 1939.773 ; gain = 1298.176
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1939.773 ; gain = 0.000
 INFO: [Common 17-1381] The checkpoint 'C:/Users/admin/Documents/autonomous-vehicle/Zybo-Z7/AutonomousVehicle.runs/synth_1/AutonomousVehicle.dcp' has been generated.
 INFO: [Vivado 12-24828] Executing command : report_utilization -file AutonomousVehicle_utilization_synth.rpt -pb AutonomousVehicle_utilization_synth.pb
-INFO: [Common 17-206] Exiting Vivado at Fri Nov  7 14:45:32 2025...
+INFO: [Common 17-206] Exiting Vivado at Sun Nov  9 16:19:09 2025...

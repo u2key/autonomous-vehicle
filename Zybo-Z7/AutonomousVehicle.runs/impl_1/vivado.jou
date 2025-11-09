@@ -3,8 +3,8 @@
 # SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
 # IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
 # SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
-# Start of session at: Fri Nov  7 14:47:46 2025
-# Process ID         : 7112
+# Start of session at: Sun Nov  9 16:20:43 2025
+# Process ID         : 14072
 # Current directory  : C:/Users/admin/Documents/autonomous-vehicle/Zybo-Z7/AutonomousVehicle.runs/impl_1
 # Command line       : vivado.exe -log AutonomousVehicle.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source AutonomousVehicle.tcl -notrace
 # Log file           : C:/Users/admin/Documents/autonomous-vehicle/Zybo-Z7/AutonomousVehicle.runs/impl_1/AutonomousVehicle.vdi
@@ -17,8 +17,8 @@
 # CPU Physical cores : 10
 # CPU Logical cores  : 12
 # Host memory        : 16874 MB
-# Swap memory        : 6979 MB
-# Total Virtual      : 23853 MB
-# Available Virtual  : 4419 MB
+# Swap memory        : 2281 MB
+# Total Virtual      : 19156 MB
+# Available Virtual  : 7708 MB
 #-----------------------------------------------------------
 source AutonomousVehicle.tcl -notrace
