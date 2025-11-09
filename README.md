@@ -57,7 +57,7 @@ sudo apt update && sudo apt install libasound2t64 libncurses5-dev libncurses5-de
   - Type `OpenCR` in `Filter your search` box
   - Inatall `OpenCR by ROBOTIS`
 
-## 3. Zybo Z7 FPGA Image Recognition Development
+## 3. Zybo Z7 HW/SW Co-Design
 
 > ### References
 > - https://phys-higashi.com/73/#toc8
@@ -183,3 +183,11 @@ wget https://raw.githubusercontent.com/Digilent/digilent-xdc/refs/heads/master/Z
   - Set `Output BIF File Path` to `c:\Users\admin\Documents\autonomous-vehicle\Zybo-Z7\system.bif`
   - Set `Outout Image` to `C:\Users\admin\Documents\autonomous-vehicle\Zybo-Z7\BOOT.bin`
   - `Create Image`
+
+## 4. On Petalinux
+```
+sudo apt install gpiod libgpiod-dev
+```
+```
+gcc main.c -o main -lgpiod
+```
